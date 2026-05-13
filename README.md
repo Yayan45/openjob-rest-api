@@ -242,12 +242,12 @@ Testing menggunakan:
 
 # Author
 
-Nama: YOUR_NAME
+Nama: yayanrifan
 
 GitHub:
 
 ```bash
-https://github.com/YOUR_USERNAME
+https://github.com/Yayan45
 ```
 
 ---
