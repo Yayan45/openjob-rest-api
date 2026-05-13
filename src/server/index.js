@@ -10,6 +10,7 @@ const jobRoutes = require("../services/jobs/routes");
 const profileRoutes = require("../services/profile/routes");
 const applicationRoutes = require("../services/applications/routes");
 const bookmarkRoutes = require("../services/bookmarks/routes");
+const documentRoutes = require("../services/documents/routes");
 
 const app = express();
 
@@ -25,6 +26,7 @@ app.use("/jobs", jobRoutes);
 app.use("/profile", profileRoutes);
 app.use("/applications", applicationRoutes);
 app.use(bookmarkRoutes);
+app.use(documentRoutes);
 
 app.use(errorMiddleware);
 
